@@ -1,0 +1,8 @@
+{
+  "id": "recipes",
+  "version": "1.0.0",
+  "name": "Ricette",
+  "description": "Pubblica ricette di cucina con foto commentate, video, dosi regolabili, allergeni, impostazioni di cottura, consigli dello chef ed esportazione PDF.",
+  "humhub": { "minVersion": "1.17" },
+  "keywords": ["ricette", "cucina", "recipes", "cooking"]
+}

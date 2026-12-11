@@ -1,0 +1,53 @@
+.rcp-wrap { max-width: 980px; margin: 0 auto; }
+.rcp-panel { background: var(--background-color-main, #fff); border: 1px solid rgba(128,128,128,.25); border-radius: 8px; padding: 18px; margin-bottom: 16px; }
+.rcp-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+.rcp-h2 { margin: 0; }
+.rcp-search { display: flex; gap: 6px; }
+.rcp-search input { min-width: 180px; }
+.rcp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.rcp-card { display: block; color: inherit; text-decoration: none; border: 1px solid rgba(128,128,128,.25); border-radius: 8px; overflow: hidden; background: var(--background-color-main, #fff); }
+.rcp-card:hover { box-shadow: 0 2px 10px rgba(0,0,0,.15); color: inherit; text-decoration: none; }
+.rcp-card-img { height: 150px; background: rgba(128,128,128,.12); display: flex; align-items: center; justify-content: center; font-size: 48px; }
+.rcp-card-img img { width: 100%; height: 100%; object-fit: cover; }
+.rcp-card-body { padding: 10px 12px; }
+.rcp-card-title { font-weight: 600; margin-bottom: 4px; }
+.rcp-muted { opacity: .7; font-size: 12px; }
+.rcp-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.rcp-chip { border: 1px solid rgba(128,128,128,.35); border-radius: 999px; padding: 2px 10px; font-size: 12px; }
+.rcp-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.rcp-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; margin: 14px 0; }
+.rcp-figure { margin: 0; }
+.rcp-figure img { width: 100%; height: 190px; object-fit: cover; border-radius: 6px; display: block; }
+.rcp-figure figcaption { font-size: 13px; font-style: italic; opacity: .85; margin-top: 4px; }
+.rcp-videos { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; margin: 14px 0; }
+.rcp-video-frame { position: relative; padding-top: 56.25%; }
+.rcp-video-frame iframe, .rcp-video-frame video { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 6px; background: #000; }
+.rcp-allergens { display: flex; flex-wrap: wrap; gap: 8px; }
+.rcp-allergen { display: inline-flex; align-items: center; gap: 5px; border: 1px solid rgba(220,120,40,.6); background: rgba(255,170,60,.12); border-radius: 6px; padding: 3px 9px; font-size: 13px; }
+.rcp-allergen-icon, .rcp-allergen-opt .rcp-allergen-icon { font-family: "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif; font-size: 18px; line-height: 1; }
+.rcp-card .rcp-allergen { padding: 1px 5px; }
+.rcp-dose { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
+.rcp-dose input { width: 72px; text-align: center; }
+.rcp-ingredients { list-style: none; padding: 0; margin: 0; }
+.rcp-ing { padding: 6px 0; border-bottom: 1px dashed rgba(128,128,128,.3); }
+.rcp-qty { font-weight: 700; }
+.rcp-cook { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.rcp-cook-item { border: 1px solid rgba(128,128,128,.3); border-radius: 8px; padding: 10px 12px; }
+.rcp-cook-item b { display: block; font-size: 20px; }
+.rcp-steps { padding-left: 22px; }
+.rcp-steps li { margin-bottom: 10px; }
+.rcp-tips { border-left: 4px solid #e08a1e; background: rgba(224,138,30,.1); padding: 12px 16px; border-radius: 4px; }
+.rcp-section-title { margin: 0 0 10px; font-size: 18px; }
+.rcp-form label.rcp-label { display: block; font-weight: 600; margin: 10px 0 4px; }
+.rcp-form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+.rcp-row { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; align-items: center; }
+.rcp-ing-row .rcp-in-qty { width: 80px; }
+.rcp-ing-row .rcp-in-unit { width: 120px; }
+.rcp-ing-row .rcp-in-name { flex: 1 1 180px; }
+.rcp-ing-row .rcp-in-note { flex: 1 1 140px; }
+.rcp-allergen-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 6px; }
+.rcp-allergen-opt { display: flex; align-items: center; gap: 6px; font-weight: 400; cursor: pointer; }
+.rcp-media-edit { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
+.rcp-thumb { width: 90px; height: 64px; object-fit: cover; border-radius: 4px; }
+.rcp-media-edit input[type=text] { flex: 1 1 220px; }
+.rcp-social { margin-top: 12px; }
