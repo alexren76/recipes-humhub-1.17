@@ -19,6 +19,18 @@ class WallEntry extends WallStreamModuleEntryWidget
         }
     }
 
+    /** Titolo mostrato nell'intestazione della voce dello stream (metodo astratto del widget padre). */
+    public function getTitle(): string
+    {
+        return (string) ($this->model->title ?? '');
+    }
+
+    /** Icona accanto al titolo nello stream. */
+    public function getIcon(): string
+    {
+        return 'cutlery';
+    }
+
     protected function renderContent(): string
     {
         try {
@@ -29,3 +41,4 @@ class WallEntry extends WallStreamModuleEntryWidget
         }
     }
 }
+
